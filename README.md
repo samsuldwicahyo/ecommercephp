@@ -9,10 +9,6 @@ Dikembangkan oleh **Samsul Dwi Cahyo**.
 
 ## Tampilan Aplikasi
 
-> Gunakan 2 screenshot yang kamu kirim dan simpan sebagai file berikut agar tampil di README:
-> - `docs/images/home-katalog.png`
-> - `docs/images/blog-section.png`
-
 ![Tampilan Home/Katalog](docs/images/home-katalog.png)
 ![Tampilan Blog](docs/images/blog-section.png)
 
